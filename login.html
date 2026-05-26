@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <style>
+        body {
+        margin: 0;
+        padding: 0;
+        background-position: center; 
+        background-repeat: no-repeat; 
+        background-attachment: fixed; 
+        font-family: Arial, sans-serif;
+        color: white; 
+    }
+    
+         </style>
+</head>
+<body class="border-b-4 flex  text-black  justify-center  items-center bg-center bg-purple-300 h-screen">
+    <div class="flex gap-40 ">
+        <div class="">
+            <div class="flex py-3">
+             <p class="mt-20 text-6xl font-bold text-purple-500">Job Portal!!</p>
+            </div> 
+            <p class="text-3xl text-black">
+                <b>End of search!!<br>
+                    End Location For Seekers and Providers</b>
+                    
+                </p>
+            </div>
+        <form action="login.php" method="post" class="border-b-2 w-96 h-96 bg-purple-200 border-transparent border-black rounded-2xl">
+            <div class="text-center pb-5 mt-10">
+                <input type="email"class="border-1 border-gray-900 w-80 h-10 m-2 rounded-lg" placeholder="Email" name="email" id=""><br>
+                <input type="password"class="border-1 border-gray-900 w-80 h-10 m-2 rounded-lg" placeholder="Password" name="pass"><br>
+                <input type="submit" class="border-1 m-3 w-80 h-10 rounded-2xl bg-purple-400 text-black" name="login" value="Login">
+            </div>
+            <div class="text-center m-5">
+                
+                <hr><p class="text-xl text-black">New to WorkFusion !!!</p>
+              <button class="border-1 m-3 w-80 h-10 rounded-2xl bg-purple-400 text-black">  <u><a href="signup.html">Create New Account</a></u></button>
+            </div>
+            
+        </form>
+    </div>
+</body>
+</html>
